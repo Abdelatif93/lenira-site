@@ -156,9 +156,12 @@ th { font-weight: 600; }
 .guide .feuille td { height: 2.25rem; }
 .guide .ligne { margin: 0; min-height: 2.25rem; padding-top: 0.6rem; border-bottom: 1px solid var(--foret); }
 
+.guide .telecharger { font-size: 0.95rem; }
+.guide .telecharger a { font-weight: 600; }
 @media print {
   body.guide { background: #fff; color: #000; font-size: 11pt; line-height: 1.4; }
   .guide .evitement { display: none; }
+  .guide .telecharger { display: none; }
   .guide main { max-width: none; padding: 0; }
   .guide section, .guide .entete { padding-top: 0.6rem; padding-bottom: 0; }
   .guide h1 { font-size: 20pt; }
