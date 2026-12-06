@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Pré-lancement : la page reste hors des moteurs de recherche jusqu'au feu vert du fondateur. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#1F3329">
+  <title>Lénira · Le calme se cultive.</title>
+  <meta name="description" content="Le shampooing doux pensé pour les cuirs chevelus à tendance séborrhéique. Des soins d'entretien à l'extrait de Quassia amara, sans huile essentielle ni parfum.">
+  <link rel="icon" href="data:,">
+  <noscript><style>#scene,.progression,.indice,.ingredients,.carte{display:none}#piste{height:auto}.ecran{max-width:42rem;margin:0 auto;padding:6rem 1.25rem 0;position:static}.hero,.chapitre{visibility:visible;opacity:1;width:auto;margin:0 0 3rem;position:static;transform:none}</style></noscript>
+  <script type="module" crossorigin src="./assets/index-DmAbSlkm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DftW1GKo.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="barre">
+    <a class="marque" href="#haut" aria-label="Lénira, retour en haut">L<span class="e">É</span>NIRA</a>
+    <a class="lien-guide" href="#formulaire">Recevoir le guide</a>
+  </header>
+
+  <nav class="progression" aria-label="Chapitres">
+    <ol>
+      <li><a href="#chapitre-0" data-i="0"><span>Agitation</span></a></li>
+      <li><a href="#chapitre-1" data-i="1"><span>Laver</span></a></li>
+      <li><a href="#chapitre-2" data-i="2"><span>Apaiser</span></a></li>
+      <li><a href="#chapitre-3" data-i="3"><span>Transparence</span></a></li>
+      <li><a href="#chapitre-4" data-i="4"><span>Le calme se cultive</span></a></li>
+    </ol>
+  </nav>
+
+  <!-- La piste : sa hauteur donne la durée du scroll. Les textes sont posés par-dessus la scène. -->
+  <div id="piste">
+    <div class="ecran">
+      <header class="hero" id="haut">
+        <p class="hero-nom" aria-hidden="true">Lénira</p>
+        <h1>Le shampooing doux pensé pour les cuirs chevelus à tendance séborrhéique.</h1>
+        <p class="hero-sous">Et un sérum visage et corps, pour les peaux à tendance séborrhéique.<br>
+        Des soins d'entretien à l'extrait de Quassia amara, sans huile essentielle ni parfum.</p>
+        <p class="hero-note"><strong>Lénira n'est pas encore en vente.</strong> Sortie prévue au printemps 2027.</p>
+      </header>
+      <p class="indice" aria-hidden="true">Défiler</p>
+
+      <article class="chapitre gauche" id="chapitre-0" data-i="0">
+        <p class="num">01</p>
+        <h2>Agitation</h2>
+        <p class="accroche">Démangeaisons. Squames. Rougeurs.</p>
+        <p>Tu as tout essayé.<br>Ta peau n'est pas fragile. Elle réagit plus fort, c'est tout.</p>
+      </article>
+
+      <article class="chapitre droite" id="chapitre-1" data-i="1">
+        <p class="num">02</p>
+        <h2>Laver</h2>
+        <p class="accroche">Shampooing Doux · 250 ml · 26 €</p>
+        <p>Un shampooing doux, pour le cuir chevelu.<br>Laisser poser 2 à 3 minutes, puis rincer.</p>
+      </article>
+
+      <article class="chapitre gauche" id="chapitre-2" data-i="2">
+        <p class="num">03</p>
+        <h2>Apaiser</h2>
+        <p class="accroche">Sérum Apaisant · 30 ml · 39 €</p>
+        <p>Un gel pour le visage et le corps, en flacon airless.<br>Sans aucun corps gras.</p>
+      </article>
+
+      <article class="chapitre droite" id="chapitre-3" data-i="3">
+        <p class="num">04</p>
+        <h2>Transparence</h2>
+        <p class="accroche">Zéro huile essentielle. Zéro parfum.</p>
+        <p>Touche un ingrédient pour voir dans quel soin il se trouve.</p>
+      </article>
+
+      <article class="chapitre gauche" id="chapitre-4" data-i="4">
+        <p class="num">05</p>
+        <h2>Le calme se cultive</h2>
+        <p class="accroche">Reçois le guide 4 semaines.</p>
+        <p>Créé par quelqu'un qui a les mêmes problèmes que vous depuis l'adolescence.</p>
+        <p><a class="bouton" href="#formulaire">Recevoir le guide 4 semaines</a></p>
+      </article>
+
+      <!-- Étiquettes des ingrédients, placées sur les amas de particules (chapitre 04). -->
+      <ul class="ingredients" aria-label="Ingrédients mis en avant">
+        <li><button type="button" data-ing="0">Acide salicylique</button></li>
+        <li><button type="button" data-ing="1">Zinc PCA</button></li>
+        <li><button type="button" data-ing="2">Panthénol</button></li>
+        <li><button type="button" data-ing="3">Glycérine</button></li>
+        <li><button type="button" data-ing="4">Niacinamide</button></li>
+        <li><button type="button" data-ing="5" class="vedette">Quassia amara</button></li>
+      </ul>
+
+      <div class="carte" id="carte" role="dialog" aria-modal="false" aria-labelledby="carte-titre" hidden>
+        <button type="button" class="fermer" id="carte-fermer" aria-label="Fermer">×</button>
+        <p class="carte-titre" id="carte-titre"></p>
+        <p id="carte-texte"></p>
+        <p class="carte-source">Rôle de l'ingrédient d'après CosIng (base officielle de l'UE), pas un résultat mesuré sur nos soins.</p>
+        <p><a href="#verifier">Voir les listes INCI</a></p>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenu" class="contenu">
+    <section aria-labelledby="titre-shampooing">
+      <h2 id="titre-shampooing">Shampooing Doux · 250 ml · 26 €</h2>
+      <p class="etape"><strong>01 · Laver</strong></p>
+      <p>Un shampooing doux, pour le cuir chevelu.</p>
+      <p>Dedans : extrait de Quassia amara, acide salicylique, zinc PCA, glycérine.</p>
+      <p>Mode d'emploi : laisser poser 2 à 3 minutes, puis rincer.<br>
+      Réservé à l'adulte.</p>
+    </section>
+
+    <section aria-labelledby="titre-serum">
+      <h2 id="titre-serum">Sérum Apaisant · 30 ml · 39 €</h2>
+      <p class="etape"><strong>02 · Apaiser</strong></p>
+      <p>Un gel pour le visage et le corps, en flacon airless.<br>
+      Sans aucun corps gras.</p>
+      <p>Dedans : extrait de Quassia amara, 4 % de niacinamide, panthénol, glycérine.</p>
+      <p>Réservé à l'adulte.</p>
+    </section>
+
+    <section aria-labelledby="titre-duo">
+      <h2 id="titre-duo">Le Duo · 55 € · livraison offerte</h2>
+      <p>Shampooing Doux 250 ml + Sérum Apaisant 30 ml.</p>
+      <p>La livraison est offerte dès 50 €.<br>
+      Sous 50 €, la livraison coûte 4,90 €.</p>
+    </section>
+
+    <section aria-labelledby="titre-quassia">
+      <h2 id="titre-quassia">Quassia amara, dans les deux soins</h2>
+      <p>Un extrait de bois de Quassia amara, un petit arbre d'Amérique tropicale.</p>
+      <p>Il est dans le Shampooing Doux et dans le Sérum Apaisant. Tu le trouveras dans les deux listes INCI.<br>
+      Son rôle : entretenir la peau et lui apporter une sensation de bien-être.<br>
+      On ne te promet pas de résultat : aucun test d'usage n'a encore été fait sur nos soins.</p>
+    </section>
+
+    <section id="verifier" aria-labelledby="titre-verifier">
+      <h2 id="titre-verifier">Ce que tu peux vérifier</h2>
+      <h3>La liste INCI complète</h3>
+      <p>Tout ce qu'il y a dedans, pour la lire avant de choisir.</p>
+      <details class="liste">
+        <summary>Liste INCI du Shampooing Doux</summary>
+        <p class="inci">AQUA, COCO-GLUCOSIDE, COCO-BETAINE, GLYCERIN, QUASSIA AMARA WOOD EXTRACT, DISODIUM COCOYL GLUTAMATE, UNDECYLENOYL GLYCINE, SODIUM CHLORIDE, SODIUM BENZOATE, POLYGLYCERYL-4 CAPRATE, SALICYLIC ACID, ZINC PCA, SODIUM COCOYL GLUTAMATE, XANTHAN GUM, POTASSIUM SORBATE, BISABOLOL, SODIUM GLUCONATE, SODIUM HYDROXIDE, LACTIC ACID.</p>
+        <p class="note">Liste provisoire (formule V4), confirmée avec le laboratoire avant la mise en vente.</p>
+      </details>
+      <details class="liste">
+        <summary>Liste INCI du Sérum Apaisant</summary>
+        <p class="inci">AQUA, NIACINAMIDE, GLYCERIN, PANTHENOL, QUASSIA AMARA WOOD EXTRACT, XYLITOL, BENZYL ALCOHOL, CAPRYLOYL GLYCINE, DIPOTASSIUM GLYCYRRHIZATE, ZINC PCA, XANTHAN GUM, SODIUM HYALURONATE, SODIUM GLUCONATE, SALICYLIC ACID, SORBIC ACID, ALOE BARBADENSIS LEAF JUICE POWDER, SODIUM HYDROXIDE, LACTIC ACID.</p>
+        <p class="note">Liste provisoire (formule V4), confirmée avec le laboratoire avant la mise en vente.</p>
+      </details>
+      <h3>Le rôle de chaque ingrédient</h3>
+      <p>D'après CosIng, la base officielle des ingrédients cosmétiques de l'Union européenne. C'est le rôle de l'ingrédient, pas un résultat mesuré sur nos soins.</p>
+      <ul class="roles">
+        <li><strong>Extrait de Quassia amara</strong> : entretient la peau et lui apporte une sensation de bien-être.</li>
+        <li><strong>Acide salicylique</strong> : exfolie en douceur, aide à éliminer les cellules mortes à la surface de la peau.</li>
+        <li><strong>Zinc PCA</strong> : retient l'eau et entretient la peau.</li>
+        <li><strong>Glycérine</strong> : retient l'eau et aide à protéger la peau.</li>
+        <li><strong>Niacinamide</strong> : aide à lisser la surface de la peau.</li>
+        <li><strong>Panthénol</strong> : entretient la peau.</li>
+      </ul>
+      <h3>La garantie 30 jours</h3>
+      <p>Satisfait ou remboursé, même produit entamé, sans renvoyer le flacon.<br>
+      Une par client. Elle s'ajoute à ton droit de rétractation de 14 jours.</p>
+      <h3>Pas encore d'avis</h3>
+      <p>Lénira n'a encore rien vendu.<br>
+      On publiera tous les résultats des 100 premiers clients qui participent au suivi, même les mauvais. Ils auront −20 % sur leur commande suivante, et ce sera écrit à côté des résultats.</p>
+    </section>
+
+    <section aria-labelledby="titre-questions">
+      <h2 id="titre-questions">Tes questions</h2>
+
+      <h3>Pourquoi ça revient ?</h3>
+      <p>Une tendance séborrhéique s'installe souvent dans la durée, avec des périodes calmes et d'autres moins. Ce qui la relance varie d'une personne à l'autre.<br>
+      Nos soins sont faits pour l'entretien au quotidien. On ne te promet pas que ça ne reviendra pas.</p>
+
+      <h3>J'ai déjà un traitement. Je fais quoi ?</h3>
+      <p>C'est ton médecin qui décide. N'arrête rien et ne change rien sans son avis.<br>
+      Montre-lui la liste de ce qu'il y a dans nos soins avant de les utiliser.</p>
+
+      <h3>Pourquoi sans huile essentielle ni parfum ? Et les corps gras ?</h3>
+      <p>Les huiles essentielles et les parfums peuvent irriter ou provoquer des allergies chez certaines personnes. On a choisi de ne pas en mettre. Cela n'exclut pas toute réaction.<br>
+      Pour les corps gras : le sérum n'en contient aucun. Pour chaque produit, tu pourras vérifier la liste toi-même.</p>
+      <details class="liste">
+        <summary>Liste des corps gras</summary>
+        <p>[À CONFIRMER : liste des corps gras de chaque produit, après la réponse du labo sur le Polyglyceryl-4 Caprate]</p>
+      </details>
+
+      <h3>Cheveux bouclés ou crépus, peaux noires : c'est pour moi ?</h3>
+      <p>On ne peut pas encore te le montrer : aucun test d'usage n'a été fait.<br>
+      Un test est prévu, avec plusieurs carnations.<br>
+      Le shampooing contient de la glycérine. On ne sait pas encore comment tes boucles le vivront.</p>
+    </section>
+
+    <section class="encadre" aria-label="Sécurité">
+      <p>Nos soins ne remplacent pas un avis médical. En cas de doute, d'aggravation ou d'apparition brutale, consultez un médecin.</p>
+    </section>
+
+    <section id="formulaire" aria-labelledby="titre-formulaire">
+      <h2 id="titre-formulaire">Reçois le guide 4 semaines</h2>
+
+      <noscript><p class="message">L'inscription n'est pas encore active. Rien n'est envoyé ni enregistré.</p></noscript>
+
+      <!-- Formulaire Brevo de la landing de test (liste « Liste d'attente Lénira », double opt-in). Aucune clé secrète ici. -->
+      <form id="inscription" method="post" novalidate data-adresse-envoi="https://3d92e330.sibforms.com/serve/MUIFABVpM0Wgg0LTHfqzvIaK2ps5-yZOtloGEVluM0DE_2z7MG2l0P9CmSKnmzDS58A7bPjLhjBnloasyBZ0-JKJO-o7HPRbmCVzpIC9-aE7_CHPQn0eV8jwzoP02FejKnV1zoDVGNJEdJtKFumJE_Zh-ybZcPgf46pegPhPQHHP50MNDfZS9HGYwaiKlmMBsudySeXBOcoiwA_BDg==">
+        <input type="hidden" id="source" name="source" value="">
+        <input type="hidden" id="choix" name="choix" value="guide">
+
+        <div class="champ">
+          <label for="email">Adresse e-mail (obligatoire)</label>
+          <input type="email" id="email" name="email" autocomplete="email" required placeholder="prenom@exemple.fr">
+          <p class="erreur" id="erreur-email-vide" hidden>Indique ton adresse e-mail.</p>
+          <p class="erreur" id="erreur-email-format" hidden>Cette adresse semble incomplète. Vérifie-la, par exemple prenom@exemple.fr.</p>
+        </div>
+
+        <div class="champ">
+          <label for="prenom">Prénom (facultatif)</label>
+          <input type="text" id="prenom" name="prenom" autocomplete="given-name">
+        </div>
+
+        <div class="champ">
+          <label class="option" for="consentement">
+            <input type="checkbox" id="consentement" name="consentement" value="oui" required autocomplete="off">
+            <span>J'accepte que Lénira utilise mon e-mail (et mon prénom, si je le donne) pour m'envoyer le guide 4 semaines et des nouvelles du lancement. Je peux me désinscrire à tout moment, avec le lien en bas de chaque e-mail.</span>
+          </label>
+          <p class="erreur" id="erreur-consentement" hidden>Coche la case pour qu'on puisse t'écrire.</p>
+          <p><a href="confidentialite.html">Politique de confidentialité</a> : ce qu'on fait de tes données et comment les effacer.</p>
+        </div>
+
+        <!-- Désactivé tant que le script n'est pas chargé : sans lui, rien ne doit partir. -->
+        <button class="bouton" type="submit" id="envoyer" disabled>Recevoir le guide 4 semaines</button>
+
+        <div role="status">
+          <p class="message" id="inactif" hidden>L'inscription n'est pas encore active. Rien n'est envoyé ni enregistré.</p>
+          <p class="message" id="echec" hidden>L'envoi n'a pas abouti. Rien n'est enregistré pour l'instant. Réessaie dans un moment.</p>
+        </div>
+      </form>
+
+      <div class="encadre" id="confirmation-guide" tabindex="-1" hidden>
+        <p>Presque fini : on vient de t'envoyer un e-mail.<br>
+        Clique sur le lien qu'il contient pour confirmer ton inscription. Ensuite, le guide arrive par e-mail.<br>
+        Pas d'e-mail ? Regarde dans les indésirables.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>Lénira · <em>Le calme se cultive.</em></p>
+    <ul>
+      <li>Contact : <a href="mailto:dsnaturalllc@gmail.com">dsnaturalllc@gmail.com</a> · <a href="tel:+14014076768">+1 401 407 6768</a> (WhatsApp)</li>
+      <li>Site lénira.com, hébergé par GitHub Pages</li>
+      <li><a href="confidentialite.html">Politique de confidentialité</a></li>
+    </ul>
+    <p>Nos soins ne remplacent pas un traitement médical.</p>
+  </footer>
+
+</body>
+</html>
