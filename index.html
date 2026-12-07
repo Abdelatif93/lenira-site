@@ -13,8 +13,8 @@
   <meta name="description" content="Le shampooing doux pensé pour les cuirs chevelus à tendance séborrhéique. Des soins d'entretien à l'extrait de Quassia amara, sans huile essentielle ni parfum.">
   <link rel="icon" href="data:,">
   <noscript><link rel="stylesheet" href="./sans-js.css"></noscript>
-  <script type="module" crossorigin src="./assets/index-D3wyoBny.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CU8LDm9u.css">
+  <script type="module" crossorigin src="./assets/index-59Llnu_m.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-g4L9aJ_u.css">
 </head>
 <body>
   <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -216,11 +216,15 @@
           <input type="email" id="email" name="email" autocomplete="email" required maxlength="254" spellcheck="false" autocapitalize="off" placeholder="prenom@exemple.fr">
           <p class="erreur" id="erreur-email-vide" hidden>Indique ton adresse e-mail.</p>
           <p class="erreur" id="erreur-email-format" hidden>Cette adresse semble incomplète. Vérifie-la, par exemple prenom@exemple.fr.</p>
+          <p class="erreur" id="erreur-email-caractere" hidden>Une adresse e-mail ne contient ni espace, ni accent, ni signe comme &lt; &gt; ou /.</p>
+          <p class="erreur" id="erreur-email-jetable" hidden>Les adresses e-mail temporaires ne sont pas acceptées. Utilise ton adresse habituelle.</p>
+          <p class="aide" id="suggestion-email" hidden>Tu voulais dire <button type="button" class="bouton-lien" id="appliquer-suggestion"></button> ? Touche-la pour corriger.</p>
         </div>
 
         <div class="champ">
-          <label for="prenom">Prénom (facultatif)</label>
-          <input type="text" id="prenom" name="prenom" autocomplete="given-name" maxlength="40">
+          <label for="prenom">Prénom (facultatif, lettres seulement)</label>
+          <input type="text" id="prenom" name="prenom" autocomplete="given-name" maxlength="40" spellcheck="false">
+          <p class="erreur" id="erreur-prenom" hidden>Seuls les lettres, les espaces, les tirets et les apostrophes sont acceptés.</p>
         </div>
 
         <div class="champ">
