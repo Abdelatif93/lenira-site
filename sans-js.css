@@ -1,0 +1,5 @@
+/* Mise en page quand JavaScript est coupé (fichier séparé : la politique de sécurité interdit le CSS en ligne). */
+#scene, .progression, .indice, .ingredients, .carte { display: none; }
+#piste { height: auto; }
+.ecran { position: static; padding: 6rem 1.25rem 0; max-width: 42rem; margin: 0 auto; }
+.hero, .chapitre { position: static; transform: none; visibility: visible; opacity: 1; width: auto; margin: 0 0 3rem; }
