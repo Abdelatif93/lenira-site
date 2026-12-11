@@ -13,8 +13,8 @@
   <meta name="description" content="Le shampooing doux pensé pour les cuirs chevelus à tendance séborrhéique. Invitation réservée aux 100 premiers inscrits : le premier lot avant l'ouverture publique.">
   <link rel="icon" href="data:,">
   <noscript><link rel="stylesheet" href="./sans-js.css"></noscript>
-  <script type="module" crossorigin src="./assets/index-Di-OyYPm.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-A2Um8fbu.css">
+  <script type="module" crossorigin src="./assets/index-DagZSQKP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BD3ou1yD.css">
 </head>
 <body>
   <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -106,7 +106,7 @@
 
   <main id="contenu" class="contenu">
     <section class="mot-fondateur" aria-labelledby="titre-fondateur">
-      <p class="grand-bienvenue">Bienvenue chez <span>Lénira</span></p>
+      <p class="grand-bienvenue">Bienvenue chez <span class="nom-lenira"><span class="visuellement-cache">Lénira</span><span aria-hidden="true">L<span class="e-accent">e<svg class="accent-feuille" viewBox="0 0 40 100" focusable="false"><defs><linearGradient id="cuivre-feuille" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D3B3"/><stop offset="0.45" stop-color="#D29E6E"/><stop offset="1" stop-color="#8A5A33"/></linearGradient></defs><path d="M20 10 C35 30 35 70 20 90 C5 70 5 30 20 10 Z" fill="url(#cuivre-feuille)"/><path d="M20 15 L20 87" stroke="#7A4E2C" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/><path d="M20 90 L20 99" stroke="#B07A4A" stroke-width="2.4" stroke-linecap="round"/></svg></span>nira</span></span></p>
       <h2 id="titre-fondateur">Le mot du fondateur</h2>
       <p>Merci d'être là. Tu fais partie des premiers à découvrir Lénira, et ça compte beaucoup pour moi.</p>
       <p>J'ai des pellicules depuis l'adolescence. Alors j'ai créé les soins que je cherchais.</p>
@@ -251,6 +251,7 @@
 
         <div role="status">
           <p class="message" id="inactif" hidden>L'inscription n'est pas encore active. Rien n'est envoyé ni enregistré.</p>
+          <p class="message" id="deja-inscrit" hidden>Tu es déjà inscrit(e) avec cette adresse. L'e-mail de confirmation t'a déjà été envoyé : regarde dans ta boîte de réception et dans les indésirables.</p>
           <p class="message" id="echec" hidden>L'envoi n'a pas abouti. Rien n'est enregistré pour l'instant. Réessaie dans un moment.</p>
         </div>
       </form>
@@ -270,9 +271,25 @@
       <li>Site lénira.com, hébergé par GitHub Pages</li>
       <li><a href="confidentialite.html">Politique de confidentialité</a></li>
       <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="#" id="gerer-cookies" hidden>Gérer les cookies</a></li>
     </ul>
     <p>Nos soins ne remplacent pas un traitement médical.</p>
   </footer>
+
+  <div class="bandeau-cookies" id="bandeau-cookies" role="dialog" aria-labelledby="titre-cookies" aria-describedby="texte-cookies" hidden>
+    <p class="titre" id="titre-cookies">Tes choix sur les cookies</p>
+    <p id="texte-cookies">Avec ton accord, on utilise un cookie de mesure (pixel Meta) pour savoir si nos publicités t'ont amené(e) ici. Sans accord, rien n'est déposé et le site marche pareil. Tu peux changer d'avis à tout moment en bas de page. <a href="confidentialite.html">En savoir plus</a></p>
+    <div class="cookies-detail" id="cookies-detail" hidden>
+      <label class="option"><input type="checkbox" disabled checked> <span>Nécessaires : mémoriser ton choix (toujours actif).</span></label>
+      <label class="option"><input type="checkbox" id="cookies-mesure"> <span>Mesure publicitaire (pixel Meta, données transmises à Meta, y compris hors de l'UE).</span></label>
+      <button type="button" class="bouton-cookies" id="cookies-valider">Valider mes choix</button>
+    </div>
+    <div class="cookies-actions">
+      <button type="button" class="bouton-cookies" id="cookies-refuser">Tout refuser</button>
+      <button type="button" class="bouton-cookies" id="cookies-accepter">Tout accepter</button>
+      <button type="button" class="lien-cookies" id="cookies-personnaliser">Personnaliser</button>
+    </div>
+  </div>
 
 </body>
 </html>
