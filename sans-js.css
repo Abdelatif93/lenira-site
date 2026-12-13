@@ -3,3 +3,5 @@
 #piste { height: auto; }
 .ecran { position: static; padding: 6rem 1.25rem 0; max-width: 42rem; margin: 0 auto; }
 .hero, .chapitre { position: static; transform: none; visibility: visible; opacity: 1; width: auto; margin: 0 0 3rem; }
+.palier::after { display: none; }
+.palier .grand-bienvenue { position: static; }
