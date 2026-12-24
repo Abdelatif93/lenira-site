@@ -179,3 +179,28 @@ th { font-weight: 600; }
   .guide .feuille td { height: 7mm; }
   .guide .feuille .ligne { min-height: 7mm; margin: 0; padding-top: 2mm; border-bottom-color: #000; }
 }
+
+/* Conseils (/conseils/) et page 404 : pages fabriquées par scripts/seo.mjs. Tout est limité à body.conseil. */
+.barre-page { display: flex; justify-content: space-between; align-items: center; gap: 1rem; max-width: 40rem; margin: 0 auto; padding: 1rem 1.25rem; }
+.marque-page { font-family: var(--serif); letter-spacing: 0.28em; font-size: 1.1rem; color: var(--foret); text-decoration: none; }
+.marque-page span { color: var(--cuivre-texte); }
+.barre-page nav { display: flex; gap: 1rem; font-size: 0.95rem; }
+.barre-page nav a { padding: 0.65rem 0; }
+.conseil a { color: var(--sauge-texte); }
+.conseil a.marque-page { color: var(--foret); }
+.conseil a.bouton { color: var(--ivoire); }
+.conseil .fil { font-size: 0.9rem; padding-top: 1rem; }
+.conseil h1 { margin-top: 0.75rem; }
+.conseil h2 { margin-top: 2.25rem; scroll-margin-top: 1rem; }
+.conseil .chapo { font-size: 1.15rem; line-height: 1.55; }
+.conseil .sommaire { background: var(--brume); border-radius: 0.5rem; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.conseil .sommaire p { margin: 0 0 0.25rem; font-weight: 600; }
+.conseil .sommaire ul { margin: 0; padding-left: 1.1rem; }
+.conseil li { margin-bottom: 0.4rem; }
+.conseil .tableau { margin: 1rem 0; }
+.conseil .tableau td, .conseil .tableau th { padding-right: 0.75rem; overflow-wrap: normal; }
+.conseil .sources { font-size: 0.95rem; }
+.conseil .sources h2, .conseil .voisins h2 { font-size: 1.2rem; }
+.conseil .liste-articles { list-style: none; padding: 0; }
+.conseil .liste-articles li { border-top: 1px solid var(--sauge-texte); padding: 0.9rem 0; margin: 0; }
+.conseil .liste-articles a { font-family: var(--serif); font-size: 1.15rem; }

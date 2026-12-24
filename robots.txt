@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Disallow: /*.pdf$
+
+Sitemap: https://xn--lnira-bsa.com/sitemap.xml
