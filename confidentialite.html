@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, follow">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <title>Politique de confidentialité · Lénira</title>
   <link rel="canonical" href="https://xn--lnira-bsa.com/confidentialite.html">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style-pages.css">
+  <script src="comptage.js" defer></script>
 </head>
 <body>
   <a class="evitement" href="#contenu">Aller au contenu</a>
@@ -17,7 +18,7 @@
     <p><a href="index.html">← Retour à la page Lénira</a></p>
 <h1>Politique de confidentialité</h1>
 
-<p><em>Dernière mise à jour : 12 décembre 2026</em></p>
+<p><em>Dernière mise à jour : 29 décembre 2026</em></p>
 
 <p>Sur lénira.com, tu peux recevoir ton invitation, le guide des ingrédients et le guide 4 semaines. Pour cela, on te demande quelques informations. Cette page explique lesquelles, pourquoi, combien de temps on les garde et comment les effacer. Elle applique le Règlement général sur la protection des données (RGPD) et la loi Informatique et Libertés.</p>
 
@@ -54,6 +55,7 @@
 <tbody>
 <tr><td>T'envoyer ton invitation, le guide des ingrédients, le guide 4 semaines et des nouvelles du lancement</td><td>Ton consentement (la case à cocher)</td></tr>
 <tr><td>Savoir quel canal t'a amené ici (champ « source »)</td><td>Notre intérêt légitime à mesurer ce qui fonctionne, avec une seule donnée, sans traceur</td></tr>
+<tr><td>Compter les visites du site, par jour et par provenance</td><td>Notre intérêt légitime à savoir si le site est vu, avec des totaux qui n'identifient personne</td></tr>
 <tr><td>Garder la preuve de ton consentement</td><td>Notre obligation de pouvoir le prouver (article 7 du RGPD)</td></tr>
 <tr><td>Répondre à tes messages et à tes demandes sur tes données</td><td>Notre obligation légale, ou ta demande</td></tr>
 </tbody>
@@ -66,6 +68,7 @@
 <ul>
 <li><strong>Ton inscription</strong> (e-mail, prénom, choix, source) : jusqu'à ta désinscription. Si tu ne réagis à aucun de nos e-mails pendant <strong>3 ans</strong>, on supprime ton inscription.</li>
 <li><strong>La preuve de ton consentement</strong> : 5 ans après ta désinscription. Elle ne sert qu'à prouver ton accord en cas de litige.</li>
+<li><strong>Les totaux de visites</strong> : 25 mois au plus.</li>
 <li><strong>Tes messages</strong> (e-mail, WhatsApp) : le temps de te répondre, puis 1 an au plus.</li>
 <li><strong>Tes demandes sur tes données</strong> : 1 an après notre réponse.</li>
 </ul>
@@ -77,13 +80,14 @@
 <li><strong>Nos prestataires</strong>, uniquement pour faire fonctionner le service, sous contrat et sans droit d'utiliser tes données pour eux-mêmes :</li>
 <li><strong>GitHub (GitHub Pages)</strong> : hébergement de la page. Comme tout hébergeur, il enregistre l'adresse IP des visiteurs pour la sécurité du service ;</li>
 <li><strong>Brevo</strong> (société française) : enregistrement des inscriptions et envoi des e-mails. Tes données d'inscription restent dans l'Union européenne ;</li>
+<li><strong>Cloudflare</strong> : comptage des visites. Il reçoit ton adresse IP pour répondre à ta demande, comme tout serveur, mais notre compteur ne l'enregistre pas. Les totaux sont gardés dans l'Union européenne ;</li>
 <li><strong>GoDaddy</strong> : gestion du nom de domaine lénira.com (aucune donnée d'inscription) ;</li>
 <li><strong>WhatsApp (Meta)</strong> : seulement si tu nous écris par WhatsApp.</li>
 </ul>
 
 <h2>6. Données envoyées hors de l'Union européenne</h2>
 
-<p>DS NATURAL LLC est établie aux États-Unis, tout comme GitHub, l'hébergeur de la page. Tes données peuvent donc être consultées ou traitées depuis les États-Unis. Brevo, qui conserve les inscriptions, est établi en France.</p>
+<p>DS NATURAL LLC est établie aux États-Unis, tout comme GitHub, l'hébergeur de la page, et Cloudflare, qui compte les visites. Tes données peuvent donc être consultées ou traitées depuis les États-Unis. Brevo, qui conserve les inscriptions, est établi en France.</p>
 
 <p>Ces transferts sont encadrés comme l'exige le RGPD (chapitre V) :</p>
 
@@ -96,7 +100,15 @@
 
 <h2>7. Cookies et traceurs</h2>
 
-<p><strong>La page n'utilise aucun cookie, aucun pixel publicitaire et aucun outil de mesure d'audience.</strong> C'est pour cela qu'elle ne t'affiche pas de bandeau de cookies.</p>
+<p><strong>La page n'utilise aucun cookie et aucun pixel publicitaire.</strong></p>
+
+<h3 id="comptage">Comptage des visites</h3>
+
+<p>À ton arrivée, la page ajoute 1 à un total : le jour et la provenance, par exemple « 12 visites depuis Instagram ». On n'enregistre ni ton adresse IP, ni ton appareil, ni ton parcours, et on ne peut pas te reconnaître d'une visite à l'autre.</p>
+
+<p>Si ton navigateur demande de ne pas être suivi, ta visite n'est pas comptée. Tu peux aussi refuser ici. Ton choix est noté dans ce navigateur, et nulle part ailleurs.</p>
+
+<p><button type="button" class="bouton" id="refus-comptage" hidden>Ne plus compter mes visites</button> <span id="etat-comptage" role="status"></span></p>
 
 <p>Dans nos e-mails, on compte le nombre total d'ouvertures et de clics, pour savoir si nos messages sont utiles. Ce suivi est réglé en mode anonyme : on ne voit pas qui a ouvert un e-mail ni qui a cliqué.</p>
 
